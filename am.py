@@ -4,7 +4,6 @@ from sklearn.linear_model import LinearRegression
 
 
 
-
 # Load dataset FIRST
 df = pd.read_csv("students.csv")
 

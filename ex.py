@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 
 
 
-# Load dataset
+# Load dataset (spreadsheet)
 df = pd.read_csv("students.csv")
 
 # Display first rows
